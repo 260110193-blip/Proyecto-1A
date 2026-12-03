@@ -17,5 +17,5 @@ Con las coordenadas $P1(15.5, 20.5)$ y $P2(18.5, 24.5)$:
 ## Instrucciones reales de compilación y ejecución
 Desde la raíz del repositorio en Git Bash:
 
-javac src/Problema1GeometricoVectorial.java -d src
-java -cp src Problema1GeometricoVectorial
+javac problemas/problema-1/Problema1GeometricoVectorial.java -d problemas/problema-1
+java -cp problemas/problema-1 Problema1GeometricoVectorial
