@@ -3,130 +3,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SIMUVECTOR-TIC — Proyecto Integrador</title>
-  <link rel="stylesheet" href="css/estilos.css">
+  <title>SIMUVECTOR-TIC — Proyecto-1A</title>
 </head>
 <body>
   <header>
     <h1>SIMUVECTOR-TIC</h1>
-    <p>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos mediante Operaciones Lógicas</p>
+    <p>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos mediante Operaciones Lógicas — Ingeniería en TICs (ITSOEH).</p>
     <nav>
-      <a href="#planteamiento">Planteamiento</a>
-      <a href="#metodologia">Metodología</a>
-      <a href="#integrantes">Integrantes</a>
-      <a href="#resultados">Resultados</a>
+      <ul>
+        <li><a href="README.md">README general</a></li>
+        <li><a href="Tareas.md">Tabla de tareas</a></li>
+        <li><a href="#problema-1">Problema 1</a></li>
+        <li><a href="#problema-2">Problema 2</a></li>
+      </ul>
     </nav>
   </header>
 
   <main>
-    <section id="planteamiento">
-      <h2>Planteamiento</h2>
-
-      <h3>Objetivo</h3>
-      <p>
-        Desarrollar un programa de dos módulos que simule la resolución de problemas reales del entorno de las
-        Tecnologías de la Información y Comunicaciones (TIC), articulando de manera práctica los conocimientos de
-        primer semestre y fortaleciendo el pensamiento lógico-matemático.
-      </p>
-
-      <h3>Problemática</h3>
-      <p>
-        Se requiere automatizar dos cálculos fundamentales mediante variables y estructuras condicionales
-        (<code>if-else</code>), sin emplear arreglos ni ciclos:
-      </p>
+    <section id="problema-1">
+      <h2>Problema 1: Módulo Geométrico-Vectorial</h2>
+      <p>Calcula los incrementos en los ejes y la distancia entre dos puntos en el plano usando variables y estructuras condicionales.</p>
       <ul>
-        <li>
-          <strong>Módulo Geométrico-Vectorial:</strong> A partir de las coordenadas de dos puntos
-          <em>P1(x1, y1)</em> y <em>P2(x2, y2)</em>, calcular los incrementos en los ejes (<em>Δx</em> y <em>Δy</em>)
-          y la distancia o magnitud del vector.
-        </li>
-        <li>
-          <strong>Módulo Financiero-Lógico:</strong> A partir de las proposiciones lógicas <em>p</em> (comprador como
-          estudiante acreditado) y <em>q</em> (equipo dentro del catálogo educativo), determinar la tasa de impuesto
-          aplicable (0%, 8% o 16%) y el cálculo correspondiente.
-        </li>
+        <li><a href="problemas/problema-1/Problema1GeometricoVectorial.java">Código fuente (Java)</a></li>
+        <li><a href="problemas/problema-1/README.md">Documentación del Problema 1</a></li>
+        <li><a href="problemas/problema-1/pruebas.md">Casos de prueba del Problema 1</a></li>
       </ul>
     </section>
 
-    <section id="metodologia">
-      <h2>Metodología</h2>
-      <p>
-        El desarrollo de <strong>SIMUVECTOR-TIC</strong> se organizó bajo la metodología de las <strong>6 D's</strong>,
-        integrando análisis matemático-lógico, programación estructurada, pruebas y control de versiones:
-      </p>
-      <ol>
-        <li>
-          <strong>D1 — Descripción del problema (Análisis):</strong> Identificación de entradas, salidas y restricciones
-          (uso de variables y condicionales <code>if-else</code>, sin arreglos ni ciclos) para el módulo
-          geométrico-vectorial y el módulo financiero-lógico.
-        </li>
-        <li>
-          <strong>D2 — Definición de la solución:</strong> Establecimiento de las fórmulas de incrementos y distancia
-          entre dos puntos, así como las proposiciones lógicas <em>p</em> y <em>q</em> y las reglas de tasas impositivas.
-        </li>
-        <li>
-          <strong>D3 — Diseño de la solución:</strong> Construcción de tablas de verdad, algoritmos y diagramas de flujo
-          previos a la codificación.
-        </li>
-        <li>
-          <strong>D4 — Desarrollo de la solución (Programación):</strong> Implementación en Java de ambos módulos a partir
-          del diseño algorítmico.
-        </li>
-        <li>
-          <strong>D5 — Depuración de pruebas:</strong> Ejecución y verificación de casos de prueba en ambos módulos
-          para validar resultados, tasas y montos finales.
-        </li>
-        <li>
-          <strong>D6 — Documentación y colaboración:</strong> Registro técnico, reflexión ética del software y
-          organización del trabajo mediante ramas y Pull Requests en Git y GitHub.
-        </li>
-      </ol>
-    </section>
-
-    <section id="integrantes">
-      <h2>Integrantes</h2>
-      <p>
-        Equipo de trabajo — Ingeniería en Tecnologías de la Información y las Comunicaciones (Grupo A, ITSOEH):
-      </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Nombre</th>
-            <th>Matrícula</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Vazquez Barragan Cesar Ernesto</td>
-            <td>260110398</td>
-          </tr>
-          <tr>
-            <td>Peña Perez Yetzarin</td>
-            <td>260110804</td>
-          </tr>
-          <tr>
-            <td>Cruz Sánchez Oliver Amaury</td>
-            <td>260110193</td>
-          </tr>
-          <tr>
-            <td>Chavez Cruz Dulce Anahi</td>
-            <td>260110616</td>
-          </tr>
-          <tr>
-            <td>Gonzalez Flores William</td>
-            <td>260110185</td>
-          </tr>
-        </tbody>
-      </table>
-    </section>
-
-    <section id="resultados">
-      <h2>Resultados</h2>
+    <section id="problema-2">
+      <h2>Problema 2: Módulo Financiero-Lógico</h2>
+      <p>Evalúa proposiciones lógicas para determinar la tasa de impuesto (0%, 8% o 16%), el monto del impuesto y el costo final.</p>
+      <ul>
+        <li><a href="problemas/problema-2/Problema2FinancieroLogico.java">Código fuente (Java)</a></li>
+        <li><a href="problemas/problema-2/README.md">Documentación del Problema 2</a></li>
+        <li><a href="problemas/problema-2/pruebas.md">Casos de prueba del Problema 2</a></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <p>Oliver Amaury Cruz Sanchez — ITSOEH, Ingeniería en TICs</p>
+    <p>Proyecto-1A — Repositorio personal de Oliver (260110193-blip).</p>
   </footer>
 </body>
 </html>

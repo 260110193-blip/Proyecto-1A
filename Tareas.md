@@ -7,12 +7,12 @@
 | T03 | web/planteamiento | Oliver | 260110193-blip | Oliver | en progreso | |
 | T04 | web/metodologia | Oliver | 260110193-blip | Oliver | en progreso | |
 | T05 | web/integrantes | Oliver | 260110193-blip | Oliver | en progreso | |
-| T06 | java/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T07 | docs/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T08 | pruebas/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T09 | java/problema-2 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T10 | docs/problema-2 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T11 | pruebas/problema-2 | Oliver | 260110193-blip | Oliver | en progreso | |
+| T06 | java/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
+| T07 | docs/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
+| T08 | pruebas/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
+| T09 | java/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
+| T10 | docs/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
+| T11 | pruebas/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
 | T12 | web/resultados | Oliver | 260110193-blip | Oliver | pendiente | |
 | T13 | web/estilos | Oliver | 260110193-blip | Oliver | pendiente | |
 | T14 | docs/presentacion | Oliver | 260110193-blip | Oliver | pendiente | |
