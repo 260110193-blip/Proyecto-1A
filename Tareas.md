@@ -9,7 +9,7 @@
 | T05 | web/integrantes | Oliver | 260110193-blip | Oliver | en progreso | |
 | T06 | java/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
 | T07 | docs/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
-| T08 | pruebas/problema-1 | Oliver | 260110193-blip | Oliver | pendiente | |
+| T08 | pruebas/problema-1 | Oliver | 260110193-blip | Oliver | en progreso | |
 | T09 | java/problema-2 | Oliver | 260110193-blip | Oliver | pendiente | |
 | T10 | docs/problema-2 | Oliver | 260110193-blip | Oliver | pendiente | |
 | T11 | pruebas/problema-2 | Oliver | 260110193-blip | Oliver | pendiente | |
