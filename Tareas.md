@@ -13,7 +13,7 @@
 | T09 | java/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
 | T10 | docs/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
 | T11 | pruebas/problema-2 | Oliver | 260110193-blip | Oliver | completada | |
-| T12 | web/resultados | Oliver | 260110193-blip | Oliver | pendiente | |
+| T12 | web/resultados | Oliver | 260110193-blip | Oliver | en progreso | |
 | T13 | web/estilos | Oliver | 260110193-blip | Oliver | pendiente | |
 | T14 | docs/presentacion | Oliver | 260110193-blip | Oliver | pendiente | |
 | T15 | docs/portada-repo | Oliver | 260110193-blip | Oliver | pendiente | |
