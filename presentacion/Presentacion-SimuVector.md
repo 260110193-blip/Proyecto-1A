@@ -1,4 +1,3 @@
-@@ -1 +1,71 @@
 ## Diapositiva 1
 ![Diapositiva 1](presentacion/slides_webp/capturas-simuvector/Captura de pantalla 2026-12-03 201339.png)
 
