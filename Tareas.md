@@ -2,11 +2,11 @@
 
 | ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | Enlace PR |
 |---|---|---|---|---|---|---|
-| T01 | organizacion/asignaciones | Oliver | 260110193-blip | Oliver | en progreso | |
-| T02 | estructura/base | Oliver | 260110193-blip | Oliver | pendiente | |
-| T03 | web/planteamiento | Oliver | 260110193-blip | Oliver | en progreso | |
-| T04 | web/metodologia | Oliver | 260110193-blip | Oliver | en progreso | |
-| T05 | web/integrantes | Oliver | 260110193-blip | Oliver | en progreso | |
+| T01 | organizacion/asignaciones | Oliver | 260110193-blip | Oliver | completada | |
+| T02 | estructura/base | Oliver | 260110193-blip | Oliver | completada | |
+| T03 | web/planteamiento | Oliver | 260110193-blip | Oliver | completada | |
+| T04 | web/metodologia | Oliver | 260110193-blip | Oliver | completada | |
+| T05 | web/integrantes | Oliver | 260110193-blip | Oliver | completada | |
 | T06 | java/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
 | T07 | docs/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
 | T08 | pruebas/problema-1 | Oliver | 260110193-blip | Oliver | completada | |
