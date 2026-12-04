@@ -57,9 +57,13 @@
     <nav>
         <a href="#titulo">Inicio</a>
         <a href="#objetivo">Objetivo</a>
+        <a href="#problematica">Problemática</a>
+        <a href="#metodologia">Metodología</a>
         <a href="#autor">Autor</a>
+        <a href="#resultados">Resultados</a>
         <a href="#doc-problema1">Módulo 1</a>
         <a href="#doc-problema2">Módulo 2</a>
+        <a href="#conclusion">Conclusión</a>
     </nav>
 
     <header>
@@ -76,11 +80,32 @@
 
         <section id="objetivo">
             <h2>Objetivo</h2>
-            <p>Desarrollar un software de consola en Java para la simulación de un sistema de cálculo geométrico-vectorial y un evaluador de impuestos tecnológicos mediante fórmulas matemáticas, operaciones lógicas (AND, OR, NOT, XOR) y estructuras selectivas (<code>if-else</code>).</p>
+            <p>Desarrollar un software de consola en lenguaje Java para la simulación de un sistema de cálculo geométrico-vectorial y un evaluador de impuestos tecnológicos mediante fórmulas matemáticas, operaciones lógicas (AND, OR, NOT, XOR), tablas de verdad y estructuras de control selectivas (<code>if-else</code>).</p>
+        </section>
+
+        <section id="problematica">
+            <h2>Problemática</h2>
+            <p>En el primer semestre de Ingeniería en TIC's se identificaron dos problemáticas específicas que requieren automatización:</p>
+            <h3>Redes y Gráficos por Computadora</h3>
+            <p>Calcular con precisión la distancia física o magnitud entre dos puntos en un plano cartesiano mediante las variaciones (Δx, Δy) para el diseño de nodos y topologías.</p>
+            <h3>Comercio Electrónico y Reglas Fiscales</h3>
+            <p>Determinar si aplica una tasa del 0%, 8% o 16% evaluando condiciones lógicas como si el comprador es estudiante y si el equipo pertenece a un catálogo educativo.</p>
+        </section>
+
+        <section id="metodologia">
+            <h2>Metodología (Modelo de las 6 D's)</h2>
+            <ul>
+                <li><strong>1. Descripción (1D):</strong> Definición de variables de entrada y salida para los módulos vectorial y fiscal.</li>
+                <li><strong>2. Definición (2D):</strong> Modelado con Δx, Δy, Teorema de Pitágoras y proposiciones lógicas <code>p</code> y <code>q</code>.</li>
+                <li><strong>3. Diseño (3D):</strong> Tabla de verdad y diagramas de flujo.</li>
+                <li><strong>4. Desarrollo (4D):</strong> Programación en Java con <code>Scanner</code>, <code>Math.pow</code>, <code>Math.sqrt</code> e <code>if-else</code>.</li>
+                <li><strong>5. Depuración (5D):</strong> Validación con 10 pruebas manuales por módulo.</li>
+                <li><strong>6. Documentación (6D):</strong> Reporte técnico y control de versiones en GitHub.</li>
+            </ul>
         </section>
 
         <section id="autor">
-            <h2>Datos del Autor</h2>
+            <h2>Autor</h2>
             <table>
                 <thead>
                     <tr>
@@ -93,19 +118,28 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td><img src="../img/oli.png" alt="Oliver" width="70" height="70"></td>
+                        <td><img src="img/oli.png" alt="Oliver" width="70" height="70"></td>
                         <td>Oliver Amaury Cruz Sanchez</td>
                         <td>260110193</td>
                         <td>260110193@itsoeh.edu.mx</td>
-                        <td><a href="../img/oli.png" target="_blank">Ver página</a></td>
+                        <td><a href="https://260110193-blip.github.io/olime/" target="_blank">Ver página</a></td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
+        <section id="resultados">
+            <h2>Análisis de Resultados</h2>
+            <ul>
+                <li><strong>Módulo Vectorial:</strong> Cálculo exacto de distancias utilizando <code>Math.sqrt</code> y <code>Math.pow</code> con coordenadas positivas, negativas y decimales.</li>
+                <li><strong>Módulo Fiscal:</strong> Evaluación correcta de las tasas de 0%, 8% y 16% con estructuras <code>if-else</code> y validación para aceptar únicamente valores 0 o 1.</li>
+            </ul>
+        </section>
+
         <section id="doc-problema1">
-            <h2>Módulo 1: Cálculo Vectorial</h2>
-            <p>Calcula la variación (Δx, Δy) y la distancia entre dos puntos en un plano 2D usando <code>double</code>, <code>Math.pow</code> y <code>Math.sqrt</code>.</p>
+            <h2>Documentación: Módulo 1 (Vectorial)</h2>
+            <p><strong>Entradas:</strong> Coordenadas x1, y1, x2, y2 (<code>double</code>).<br>
+            <strong>Salidas:</strong> Incremento en X, incremento en Y y distancia final.</p>
             <div class="terminal">
                 $ javac Problema1.java<br>
                 $ java Problema1
@@ -113,17 +147,20 @@
         </section>
 
         <section id="doc-problema2">
-            <h2>Módulo 2: Evaluador Fiscal</h2>
-            <p>Evalúa las proposiciones <code>p</code> (estudiante) y <code>q</code> (equipo educativo) con estructuras <code>if-else</code> para aplicar tasas de 0%, 8% o 16%.</p>
+            <h2>Documentación: Módulo 2 (Fiscal)</h2>
+            <p><strong>Entradas:</strong> Precio base (<code>double</code>), <code>p</code> (0 o 1), <code>q</code> (0 o 1).<br>
+            <strong>Salidas:</strong> Tasa aplicada (%), monto del impuesto y costo final.</p>
             <div class="terminal">
                 $ javac Problema2.java<br>
                 $ java Problema2
             </div>
         </section>
+
+        <section id="conclusion">
+            <h2>Conclusión</h2>
+            <p>El proyecto <em>SimuVector-TIC</em> permitió aplicar fórmulas matemáticas, lógica proposicional y control condicional en Java dentro de un proyecto integrador funcional.</p>
+        </section>
     </main>
 
 </body>
 </html>
-                    <tr><td>01</td><td>$15,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$15,000.00</td></tr>
-                    <tr><td>02</td><td>$25,500.50</td><td>1</td><td>0</td><td>8%</td><td>$2,040.04</td><td>$27,540.54</td></tr>
-                    <tr><td>0
